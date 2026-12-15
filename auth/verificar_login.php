@@ -55,7 +55,7 @@ try {
     $_SESSION['usuario_rol'] = $usuario['id_rol'];
 
     
-    header('Location: ../admin/dashboard.php');
+    header('Location: ../dashboard.php');
     exit;
 
 } catch (PDOException $e) {
