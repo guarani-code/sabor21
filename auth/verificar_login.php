@@ -1,51 +1,67 @@
 <?php
-    session_star();
 
-    require_once __DIR__ . "/../php/conexion.php";
+session_start();
 
-    if($_SERVER[REQUEST_METHOD] !== 'POST'){
-        header("Location: ../admin/login.php");
+require_once __DIR__ . "/../php/conexion.php";
+
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    header("Location: ../admin/login.php");
+    exit;
+}
+
+$correo = trim($_POST['correo'] ?? "");
+$contra = $_POST['contra'] ?? "";
+
+if ($correo === "" || $contra === "") {
+    header('Location: ../admin/login.php?error=campos');
+    exit;
+}
+
+try {
+
+    $sql = "SELECT 
+                id_usu,
+                nombre,
+                apellido,
+                email,
+                contrasena,
+                id_rol,
+                estado
+            FROM usuarios
+            WHERE email = :email
+            LIMIT 1";
+
+    $stmt = $conexion->prepare($sql);
+
+    $stmt->execute([
+        ":email" => $correo
+    ]);
+
+    $usuario = $stmt->fetch();
+
+    if (
+        !$usuario ||
+        !$usuario['estado'] ||
+        !password_verify($contra, $usuario['contrasena'])
+    ) {
+        header('Location: ../admin/login.php?error=credenciales');
         exit;
     }
 
-    $correo = trim($_POST['correo'] ??  "");
-    $contra = $_POST['contra'] ??  "";
+    session_regenerate_id(true);
 
-    if($email === "" || $contra ""){
-        header('Location: ../admin/login.php?error=campos');
-        exit;
-    }
+    $_SESSION['usuario_id'] = $usuario['id_usu'];
+    $_SESSION['usuario_nombre'] = $usuario['nombre'];
+    $_SESSION['usuario_rol'] = $usuario['id_rol'];
 
-    try{
-        $sql = "SELECT 
-                    id_usu,
-                    nombre,
-                    apellido,
-                    email,
-                    contrasena,
-                    id_rol,
-                    estado
-                FROM usuarios
-                WHERE email = :email
-                LIMIT 1";
+    
+    header('Location: ../admin/dashboard.php');
+    exit;
 
-                $stmt = $conexion->prepare($sql);
+} catch (PDOException $e) {
 
-                $stmt->execute([
-                    ":email" => $email
-                ]);
+    error_log($e->getMessage());
 
-                $usuario = $stmt->fetch();
-
-                if(!$usuario || !$usuario['estado'] || !password_verify($contra, $usuario['contra'])){
-                    header('Location: ../admin/login.php?error=credenciales');
-                    exit;
-                } else {
-                    header('Location: ../adminlogin.php');
-                    exit;
-                }
-
-
-
-
-    }
+    header('Location: ../admin/login.php?error=servidor');
+    exit;
+}
