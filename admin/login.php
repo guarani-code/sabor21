@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -23,7 +22,7 @@
                 <p>Ingresá tus datos para continuar</p>
             </div>
 
-            <form action="#" method="POST">
+            <form action="../auth/verificar_login.php" method="POST">
 
                 <div class="input-group">
                     <label for="usuario">Usuario o correo</label>
