@@ -8,8 +8,8 @@
         exit;
     }
 
-    $correo = trim($_POST['correo'] ?? : "");
-    $contra = $_POST['contra'] ?? : "";
+    $correo = trim($_POST['correo'] ??  "");
+    $contra = $_POST['contra'] ??  "";
 
     if($email === "" || $contra ""){
         header('Location: ../admin/login.php?error=campos');
