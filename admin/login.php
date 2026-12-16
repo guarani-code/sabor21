@@ -7,7 +7,6 @@
     <link rel="stylesheet" href="../css/login.css">
 </head>
 <body>
-
     <main class="login-container">
 
         <section class="login-card">
@@ -25,11 +24,11 @@
             <form action="../auth/verificar_login.php" method="POST">
 
                 <div class="input-group">
-                    <label for="usuario">Usuario o correo</label>
+                    <label for="usuario">Correo</label>
                     <input
                         type="text"
                         id="usuario"
-                        name="usuario"
+                        name="correo"
                         placeholder="Ingresá tu usuario"
                         required
                     >
@@ -40,7 +39,7 @@
                     <input
                         type="password"
                         id="password"
-                        name="password"
+                        name="contra"
                         placeholder="Ingresá tu contraseña"
                         required
                     >
@@ -72,3 +71,4 @@
 
 </body>
 </html>
+
