@@ -2,7 +2,7 @@
 
 session_start();
 
-require_once __DIR__ . "/../php/conexion.php";
+require_once __DIR__ . "../../php/conexion.php";
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header("Location: ../admin/login.php");
