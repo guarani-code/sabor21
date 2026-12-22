@@ -44,6 +44,7 @@ try {
         !$usuario['estado'] ||
         !password_verify($contra, $usuario['contrasena'])
     ) {
+        $_SESSION['error_login'] = "Correo o contraseña incorrectos.";
         header('Location: ../admin/login.php?error=credenciales');
         exit;
     }
