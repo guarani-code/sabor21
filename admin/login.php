@@ -1,3 +1,11 @@
+<?php
+session_start();
+
+$error = $_SESSION['error_login'] ?? null;
+
+unset($_SESSION['error_login']);
+?>
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -5,8 +13,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Acceso Administrador | Sabor 21</title>
     <link rel="stylesheet" href="../css/login.css">
+    <link rel="stylesheet" href="../css/alertas.css">
 </head>
 <body>
+
+    <?php if ($error): ?>
+        <div class="alert-error">
+            <?= htmlspecialchars($error) ?>
+         </div>
+    <?php endif; ?>
+
     <main class="login-container">
 
         <section class="login-card">
@@ -71,4 +87,5 @@
 
 </body>
 </html>
+
 
