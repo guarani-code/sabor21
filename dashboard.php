@@ -1,5 +1,5 @@
 <?php 
-require_once "../php/contador_dashboard.php";
+require_once "../php/contador.php";
 
 $datos = Contador($conexion);
 
