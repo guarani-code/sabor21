@@ -14,9 +14,7 @@ $total_activos = $datos['productos_activos'];
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Dashboard | Sabor 21</title>
-
     <link rel="stylesheet" href="css/dashboard.css">
 </head>
 
@@ -24,208 +22,173 @@ $total_activos = $datos['productos_activos'];
 
     <div class="dashboard">
 
-        <!-- SIDEBAR -->
         <aside class="sidebar">
 
             <div class="logo">
-                <h2>S21<span>.</span></h2>
-                <small>ADMINISTRACIÓN</small>
+                <span class="logo-icon">🍔</span>
+                <div>
+                    <h2>Sabor <span>21</span></h2>
+                    <small>Restaurante</small>
+                </div>
             </div>
 
             <nav class="menu">
-                <a href="#" class="active">▦ Dashboard</a>
-                <a href="#productos">▣ Productos</a>
-                <a href="#categorias">▤ Categorías</a>
+                <a href="#" class="active">⌂ Dashboard</a>
+                <a href="#">🛒 Pedidos</a>
+                <a href="#">🍔 Productos</a>
+                <a href="#">▤ Categorías</a>
+                <a href="#">♙ Clientes</a>
+                <a href="#">▥ Reportes</a>
+                <a href="#">⚙ Configuración</a>
+            </nav>
 
-            <a href="logout.php" class="logout">↪ Cerrar sesión</a>
+            <div class="sidebar-footer">
+                <div class="avatar">A</div>
+                <div>
+                    <strong>Administrador</strong>
+                    <small>Panel de control</small>
+                </div>
+            </div>
 
         </aside>
 
-
-        <!-- CONTENIDO PRINCIPAL -->
         <main class="main-content">
 
             <header class="topbar">
+                <h2>Dashboard</h2>
 
-                <div>
-                    <h1>Dashboard</h1>
-                    <p>Bienvenido al panel de administración.</p>
+                <div class="topbar-right">
+                    <span>🔔</span>
+                    <div class="user-avatar">A</div>
                 </div>
-
-                <div class="profile">
-                    <div class="avatar">A</div>
-
-                    <div>
-                        <strong>Administrador</strong>
-                        <small>Panel de control</small>
-                    </div>
-                </div>
-
             </header>
 
+            <section class="welcome">
+                <div>
+                    <h1>¡Hola, Administrador! 👋</h1>
+                    <p>Resumen general de Sabor 21</p>
+                </div>
+            </section>
 
-            <!-- ESTADÍSTICAS -->
             <section class="statistics">
 
-                <article class="stat-card">
-                    <div class="stat-icon">🍔</div>
-                    <p>Total de productos</p>
-                    <h2><?= $total_productos ?></h2>
-                    <small>Productos registrados</small>
+                <article class="stat-card red">
+                    <div class="stat-icon">🛒</div>
+                    <div>
+                        <p>Pedidos hoy</p>
+                        <h2>12</h2>
+                    </div>
                 </article>
 
-                <article class="stat-card">
-                    <div class="stat-icon">📂</div>
-                    <p>Categorías</p>
-                    <h2><?= $total_categorias ?></h2>
-                    <small>Categorías disponibles</small>
+                <article class="stat-card green">
+                    <div class="stat-icon">💰</div>
+                    <div>
+                        <p>Ventas hoy</p>
+                        <h2>Gs. 360.000</h2>
+                    </div>
                 </article>
 
-                <article class="stat-card">
-                    <div class="stat-icon">🟢</div>
-                    <p>Productos activos</p>
-                    <h2><?= $total_activos ?></h2>
-                    <small>Disponibles para clientes</small>
+                <article class="stat-card blue">
+                    <div class="stat-icon">📦</div>
+                    <div>
+                        <p>Productos</p>
+                        <h2>24</h2>
+                    </div>
+                </article>
+
+                <article class="stat-card purple">
+                    <div class="stat-icon">👥</div>
+                    <div>
+                        <p>Clientes</p>
+                        <h2>87</h2>
+                    </div>
                 </article>
 
             </section>
 
+            <section class="content-grid">
 
-            <!-- PRODUCTOS -->
-            <section class="products-section" id="productos">
+                <article class="panel orders-panel">
 
-                <div class="section-header">
-
-                    <div>
-                        <h2>Gestión de productos</h2>
-                        <p>Administrá los productos de tu restaurante.</p>
+                    <div class="panel-header">
+                        <h2>Pedidos recientes</h2>
+                        <a href="#">Ver todos →</a>
                     </div>
 
-                    <button class="btn-primary">
-                        + Agregar producto
-                    </button>
+                    <div class="orders-list">
 
-                </div>
+                        <div class="order">
+                            <div class="order-image">🍔</div>
+                            <div class="order-info">
+                                <strong>#P-0124</strong>
+                                <small>Hamburguesa Clásica ×1</small>
+                            </div>
+                            <span class="status preparing">En preparación</span>
+                            <small class="time">19:42</small>
+                        </div>
 
+                        <div class="order">
+                            <div class="order-image">🍔</div>
+                            <div class="order-info">
+                                <strong>#P-0123</strong>
+                                <small>Doble Cheeseburger ×1</small>
+                            </div>
+                            <span class="status ready">Listo</span>
+                            <small class="time">19:30</small>
+                        </div>
 
-                <!-- FILTROS -->
-                <div class="filters">
+                        <div class="order">
+                            <div class="order-image">🍔</div>
+                            <div class="order-info">
+                                <strong>#P-0122</strong>
+                                <small>BBQ Burger ×1</small>
+                            </div>
+                            <span class="status delivery">En camino</span>
+                            <small class="time">19:18</small>
+                        </div>
 
-                    <input
-                        type="search"
-                        placeholder="Buscar producto..."
-                        class="search"
-                    >
+                    </div>
 
-                    <select>
-                        <option value="">Todas las categorías</option>
-                        <option>Hamburguesas</option>
-                        <option>Pizzas</option>
-                        <option>Lomitos y sándwiches</option>
-                        <option>Bebidas</option>
-                    </select>
+                </article>
 
-                    <select>
-                        <option value="">Todos los estados</option>
-                        <option>Activo</option>
-                        <option>Inactivo</option>
-                    </select>
+                <article class="panel best-panel">
 
-                </div>
+                    <div class="panel-header">
+                        <h2>🔥 Más vendidos</h2>
+                    </div>
 
+                    <div class="best-list">
 
-                <!-- TABLA -->
-                <div class="table-container">
+                        <div class="best-item">
+                            <span class="position first">1</span>
+                            <div class="best-image">🍔</div>
+                            <div>
+                                <strong>Hamburguesa Clásica</strong>
+                                <small>28 pedidos</small>
+                            </div>
+                        </div>
 
-                    <table>
+                        <div class="best-item">
+                            <span class="position second">2</span>
+                            <div class="best-image">🍔</div>
+                            <div>
+                                <strong>Doble Cheeseburger</strong>
+                                <small>17 pedidos</small>
+                            </div>
+                        </div>
 
-                        <thead>
-                            <tr>
-                                <th>Producto</th>
-                                <th>Categoría</th>
-                                <th>Precio</th>
-                                <th>Estado</th>
-                                <th>Acciones</th>
-                            </tr>
-                        </thead>
+                        <div class="best-item">
+                            <span class="position third">3</span>
+                            <div class="best-image">🍔</div>
+                            <div>
+                                <strong>BBQ Burger</strong>
+                                <small>12 pedidos</small>
+                            </div>
+                        </div>
 
-                        <tbody>
+                    </div>
 
-                            <tr>
-                                <td>
-                                    <div class="product">
-                                        <img src="../img/hamburguesas/clasica.png" alt="">
-                                        <span>Hamburguesa Clásica</span>
-                                    </div>
-                                </td>
-
-                                <td>Hamburguesas</td>
-                                <td>25.000 Gs.</td>
-
-                                <td>
-                                    <span class="badge active">Activo</span>
-                                </td>
-
-                                <td class="actions">
-                                    <button class="edit">Editar</button>
-                                    <button class="delete">Eliminar</button>
-                                </td>
-                            </tr>
-
-
-                            <tr>
-                                <td>
-                                    <div class="product">
-                                        <img src="../img/hamburguesas/bbq.png" alt="">
-                                        <span>BBQ Burger</span>
-                                    </div>
-                                </td>
-
-                                <td>Hamburguesas</td>
-                                <td>45.000 Gs.</td>
-
-                                <td>
-                                    <span class="badge active">Activo</span>
-                                </td>
-
-                                <td class="actions">
-                                    <button class="edit">Editar</button>
-                                    <button class="delete">Eliminar</button>
-                                </td>
-                            </tr>
-
-
-                            <tr>
-                                <td>
-                                    <div class="product">
-                                        <img src="../img/hamburguesas/pollo.png" alt="">
-                                        <span>Crispy Chicken Burger</span>
-                                    </div>
-                                </td>
-
-                                <td>Hamburguesas</td>
-                                <td>35.000 Gs.</td>
-
-                                <td>
-                                    <span class="badge inactive">Inactivo</span>
-                                </td>
-
-                                <td class="actions">
-                                    <button class="edit">Editar</button>
-                                    <button class="delete">Eliminar</button>
-                                </td>
-                            </tr>
-
-                        </tbody>
-
-                    </table>
-
-                </div>
-
-                <div class="table-footer">
-                    <span>Mostrando 3 productos</span>
-                    <span>Administración Sabor 21</span>
-                </div>
+                </article>
 
             </section>
 
@@ -235,3 +198,4 @@ $total_activos = $datos['productos_activos'];
 
 </body>
 </html>
+
