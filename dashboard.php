@@ -1,5 +1,5 @@
 <?php 
-require_once "../php/contador.php";
+require_once __DIR__ . "/php/contador.php";
 
 $datos = Contador($conexion);
 
