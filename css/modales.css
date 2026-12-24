@@ -23,7 +23,7 @@
     position: relative;
     width: 100%;
     max-width: 430px;
-    background: #4e4d4d;
+    background: #32151B;
     border-radius: 20px;
     padding: 35px 30px;
     text-align: center;
@@ -97,14 +97,14 @@
 
 /* TÍTULO Y DESCRIPCIÓN */
 .modal h2 {
-    color: #252525;
+    color: #FFFFFF;
     font-size: 22px;
     font-weight: 700;
     margin-bottom: 12px;
 }
 
 .modal p {
-    color: #777;
+    color: #E7C9CD;
     font-size: 14px;
     line-height: 1.6;
     margin-bottom: 25px;
