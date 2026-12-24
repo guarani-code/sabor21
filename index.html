@@ -78,8 +78,13 @@
                     Total: 0 Gs.
                 </p>
 
-                <button onclick="abrirModal()" id="btn-vaciar-carrito" type="button">
-                    <i class="fa-solid fa-trash"></i>  Vaciar carrito
+                <button
+                    onclick="abrirModal('modalVaciarCarrito')"
+                    id="btn-vaciar-carrito"
+                    type="button"
+                >
+                <i class="fa-solid fa-trash"></i>
+                Vaciar carrito
                 </button>
 
                 <button onclick="irFormulario()" id="btn-pedir">
@@ -115,24 +120,53 @@
             </button>
 
         </footer>
+   
+<!-- MODAL CONFIRMAR VACIAR CARRITO -->
+<div class="modal-overlay" id="modalVaciarCarrito">
 
-         <!--Modal de alerta para eliminar los productos del carrito-->
+    <div class="modal modal-warning">
 
-        <div class="modal" id="modal">
-            <div class="alert theme-danger" role="alert">
-                <p>¿Estás seguro que quieres borrar los productos del carrito?</p>
-        
-                <div>
-                    <button onclick="vaciarCarrito(); cerrarModal();">
-                        Sí, estoy seguro
-                    </button>
-        
-                    <button onclick="cerrarModal()">
-                        No, no quiero borrarlo
-                    </button>
-                </div>
-            </div>
+        <button
+            type="button"
+            class="modal-close"
+            onclick="cerrarModal('modalVaciarCarrito')"
+            aria-label="Cerrar modal"
+        >
+            &times;
+        </button>
+
+        <div class="modal-icon">
+            !
         </div>
+
+        <h2>¿Vaciar carrito?</h2>
+
+        <p>
+            ¿Estás seguro de que deseas eliminar todos
+            los productos de tu carrito?
+            Esta acción no se puede deshacer.
+        </p>
+        <div class="modal-actions">
+            <button
+                type="button"
+                class="modal-btn secondary"
+                onclick="cerrarModal('modalVaciarCarrito')"
+            >
+            Cancelar
+            </button>
+            <button
+                type="button"
+                class="modal-btn"
+                onclick="vaciarCarrito(); cerrarModal('modalVaciarCarrito')"
+            >
+                <i class="fa-solid fa-trash"></i>
+                Sí, vaciar
+            </button>
+        </div>
+        <div class="modal-decoration"></div>
+    </div>
+</div>
+
 
 
 
