@@ -7,11 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Sabor 21</title>
-
-    <!-- Boostrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
-
+    
     <link rel="stylesheet" href="css/index.css">
     <link rel="stylesheet" href="css/productos.css">
     <link rel="stylesheet" href="css/modales.css">
@@ -118,23 +114,51 @@
             </div>
         </div>
 
-        <!--Modal de alerta para eliminar los productos del carrito-->
+        <!-- MODAL CONFIRMAR VACIAR CARRITO -->
+<div class="modal-overlay" id="modalVaciarCarrito">
 
-        <div class="modal" id="modal">
-            <div class="alert theme-danger" role="alert">
-                <p>¿Estás seguro que quieres borrar los productos del carrito?</p>
-        
-                <div>
-                    <button onclick="vaciarCarrito(); cerrarModal();">
-                        Sí, estoy seguro
-                    </button>
-        
-                    <button onclick="cerrarModal()">
-                        No, no quiero borrarlo
-                    </button>
-                </div>
-            </div>
+    <div class="modal modal-warning">
+
+        <button
+            type="button"
+            class="modal-close"
+            onclick="cerrarModal('modalVaciarCarrito')"
+            aria-label="Cerrar modal"
+        >
+            &times;
+        </button>
+
+        <div class="modal-icon">
+            !
         </div>
+
+        <h2>¿Vaciar carrito?</h2>
+
+        <p>
+            ¿Estás seguro de que deseas eliminar todos
+            los productos de tu carrito?
+            Esta acción no se puede deshacer.
+        </p>
+        <div class="modal-actions">
+            <button
+                type="button"
+                class="modal-btn secondary"
+                onclick="cerrarModal('modalVaciarCarrito')"
+            >
+            Cancelar
+            </button>
+            <button
+                type="button"
+                class="modal-btn"
+                onclick="vaciarCarrito(); cerrarModal('modalVaciarCarrito')"
+            >
+                <i class="fa-solid fa-trash"></i>
+                Sí, vaciar
+            </button>
+        </div>
+        <div class="modal-decoration"></div>
+    </div>
+</div>
 
 
         <!-- JAVASCRIPT -->
@@ -144,7 +168,7 @@
         <script src="js/categorias.js"></script>
         <script src="js/btn-hambur.js"></script>
         <script src="js/enlaces.js"></script>
-        <script src="js/modal.js"></script>
+        <script src="js/modales.js"></script>
 
 </body>
 
