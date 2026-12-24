@@ -99,10 +99,6 @@ unset($_SESSION['error_login']);
                 <img src="../img/logo.png" alt="Sabor 21">
             </div>
 
-            <div class="modal-icon">
-                ✕
-            </div>
-
             <h2>Credenciales incorrectas</h2>
 
             <p id="mensajeLogin">
