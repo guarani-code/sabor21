@@ -1,56 +1,215 @@
 
-#modal {
-    display: none;
+
+/* CONTENEDOR DEL MODAL */
+.modal-overlay {
     position: fixed;
     inset: 0;
-    background: rgba(0, 0, 0, 0.75);
-    z-index: 2000;
-    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background: rgba(20, 20, 20, 0.65);
+    backdrop-filter: blur(5px);
+    display: none;
     align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 9999;
 }
 
-#modal .alert {
-    width: 90%;
-    max-width: 400px;
-    background: #161313;
-    color: white;
-    border: 1px solid #ff6b16;
-    border-radius: 15px;
-    padding: 25px;
+.modal-overlay.show {
+    display: flex;
+    animation: aparecerOverlay 0.25s ease;
+}
+
+/* TARJETA DEL MODAL */
+.modal {
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 35px 30px;
     text-align: center;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+    animation: aparecerModal 0.3s ease;
 }
 
-#modal p {
-    font-size: 16px;
+/* BOTÓN CERRAR */
+.modal-close {
+    position: absolute;
+    top: 13px;
+    right: 17px;
+    border: none;
+    background: transparent;
+    color: #888;
+    font-size: 27px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.modal-close:hover {
+    color: #c8172c;
+    transform: rotate(90deg);
+}
+
+/* LOGO */
+.modal-logo {
+    margin-bottom: 20px;
+}
+
+.modal-logo img {
+    width: 115px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* ICONO */
+.modal-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+/* COLORES SEGÚN EL TIPO DE MODAL */
+.modal-error .modal-icon {
+    background: #ffe5e8;
+    color: #d62839;
+}
+
+.modal-success .modal-icon {
+    background: #e0f7e9;
+    color: #159447;
+}
+
+.modal-warning .modal-icon {
+    background: #fff2d6;
+    color: #e69b16;
+}
+
+.modal-info .modal-icon {
+    background: #e5efff;
+    color: #3975cf;
+}
+
+/* TÍTULO Y DESCRIPCIÓN */
+.modal h2 {
+    color: #252525;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.modal p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
     margin-bottom: 25px;
 }
 
-#modal .alert div {
+/* BOTONES */
+.modal-actions {
     display: flex;
     justify-content: center;
-    gap: 10px;
-    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
 }
 
-#modal button {
-    padding: 10px 15px;
+.modal-btn {
     border: none;
-    border-radius: 8px;
+    background: #c8172c;
+    color: #ffffff;
+    padding: 13px 22px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
     cursor: pointer;
-    font-weight: bold;
+    transition: 0.2s;
 }
 
-#modal button:first-child {
-    background: #dc3545;
-    color: white;
+.modal-btn:hover {
+    background: #a91124;
+    transform: translateY(-2px);
 }
 
-#modal button:last-child {
-    background: #444;
-    color: white;
+.modal-btn.secondary {
+    background: #eeeeee;
+    color: #444;
 }
 
-#modal button:hover {
-    opacity: 0.8;
+.modal-btn.secondary:hover {
+    background: #dddddd;
 }
+
+/* DECORACIÓN INFERIOR */
+.modal-decoration {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: #c8172c;
+}
+
+.modal-success .modal-decoration {
+    background: #159447;
+}
+
+.modal-warning .modal-decoration {
+    background: #e69b16;
+}
+
+.modal-info .modal-decoration {
+    background: #3975cf;
+}
+
+/* ANIMACIONES */
+@keyframes aparecerOverlay {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes aparecerModal {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+    .modal {
+        padding: 30px 22px;
+        border-radius: 16px;
+    }
+
+    .modal h2 {
+        font-size: 19px;
+    }
+
+    .modal p {
+        font-size: 13px;
+    }
+
+    .modal-actions {
+        flex-direction: column;
+    }
+
+    .modal-btn {
+        width: 100%;
+    }
+}
+
