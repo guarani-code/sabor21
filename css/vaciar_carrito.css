@@ -1,0 +1,47 @@
+#btn-vaciar-carrito {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 11px 17px;
+
+    background: #fff0f1;
+    color: #c8172c;
+
+    border: 1px solid #f3c5cb;
+    border-radius: 9px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+#btn-vaciar-carrito i {
+    font-size: 14px;
+}
+
+#btn-vaciar-carrito:hover {
+    background: #c8172c;
+    color: #ffffff;
+    border-color: #c8172c;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(200, 23, 44, 0.2);
+}
+
+#btn-vaciar-carrito:active {
+    transform: scale(0.97);
+}
+
+#btn-vaciar-carrito:focus-visible {
+    outline: 3px solid rgba(200, 23, 44, 0.3);
+    outline-offset: 3px;
+}
+
+#btn-vaciar-carrito:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
