@@ -142,7 +142,7 @@ $total_activos = $datos['productos_activos'];
                             <span class="stat-label">PERSONAL</span>
                         </div>
 
-                        <h3><?php echo $total_empleados?></h3>
+                        <h3><?php echo $total_productos?></h3>
                         <p>Total de empleados</p>
 
                     </article>
@@ -174,7 +174,7 @@ $total_activos = $datos['productos_activos'];
                             <span class="stat-label">PEDIDOS</span>
                         </div>
 
-                        <h3><?php echo $total_pedidos?></h3>
+                        <h3><?php echo $total_activos?></h3>
                         <p>Pedidos generados</p>
 
                     </article>
