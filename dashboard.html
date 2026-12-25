@@ -19,8 +19,7 @@ $total_activos = $datos['productos_activos'];
 
     <link rel="stylesheet" href="css/dashboard.css">
 
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
@@ -32,7 +31,6 @@ $total_activos = $datos['productos_activos'];
 
             <div class="sidebar-logo">
                 <img class="logo-sabor21" src="img/logo.png" alt="Sabor 21">
-                <p>ADMINISTRACIÓN</p>
             </div>
 
             <nav class="sidebar-nav">
@@ -61,8 +59,6 @@ $total_activos = $datos['productos_activos'];
                     <span>Empleados</span>
                 </a>
 
-                <span class="nav-titulo">SISTEMA</span>
-
             </nav>
 
             <div class="sidebar-footer">
@@ -71,12 +67,12 @@ $total_activos = $datos['productos_activos'];
                     <div class="admin-avatar">A</div>
 
 
-                <a href="#" class="logout">
-                    <i class="fa-solid fa-right-from-bracket"></i>
-                    Cerrar sesión
-                </a>
+                    <a href="#" class="logout">
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                        Cerrar sesión
+                    </a>
 
-            </div>
+                </div>
 
         </aside>
 
@@ -130,69 +126,62 @@ $total_activos = $datos['productos_activos'];
                 </div>
 
 
-                <div class="stats-grid">
+                <section class="stats-grid">
 
-                    <article class="stat-card">
-
-                        <div class="stat-top">
-                            <div class="stat-icon red">
-                                <i class="fa-solid fa-users"></i>
-                            </div>
-
-                            <span class="stat-label">PERSONAL</span>
+                    <!-- Productos -->
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <p>Total de productos</p>
+                            <h2>
+                                <?= $totalProductos ?>
+                            </h2>
                         </div>
 
-                        <h3><?php echo $total_productos?></h3>
-                        <p>Total de empleados</p>
+                        <div class="stat-icon red">
+                            <i class="fa-solid fa-burger"></i>
+                        </div>
+                    </div>
 
-                    </article>
-
-
-                    <article class="stat-card">
-
-                        <div class="stat-top">
-                            <div class="stat-icon orange">
-                                <i class="fa-solid fa-utensils"></i>
-                            </div>
-
-                            <span class="stat-label">CATEGORIAS</span>
+                    <!-- Categorías -->
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <p>Total de categorías</p>
+                            <h2>
+                                <?= $totalCategorias ?>
+                            </h2>
                         </div>
 
-                        <h3><?php echo $total_categorias?></h3>
-                        <p>Productos registrados</p>
+                        <div class="stat-icon purple">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                    </div>
 
-                    </article>
-
-
-                    <article class="stat-card">
-
-                        <div class="stat-top">
-                            <div class="stat-icon green">
-                                <i class="fa-solid fa-bag-shopping"></i>
-                            </div>
-
-                            <span class="stat-label">PEDIDOS</span>
+                    <!-- Empleados -->
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <p>Total de empleados</p>
+                            <h2>
+                                <?= $totalEmpleados ?>
+                            </h2>
                         </div>
 
-                        <h3><?php echo $total_activos?></h3>
-                        <p>Pedidos generados</p>
+                        <div class="stat-icon green">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                    </div>
 
-                    </article>
+                </section>
 
-                </div>
+    </div>
 
-            </section>
+    </section>
 
-            <footer class="dashboard-footer">
-                <p>© 2026 Sabor 21 · Panel administrativo</p>
-                <span>Desarrollado por Guaraní Code</span>
-            </footer>
-
-        </main>
+    </main>
 
     </div>
 
     <!-- Javascript -->
-     <script src="js/tema.js"></script>
+    <script src="js/tema.js"></script>
 </body>
+
 </html>

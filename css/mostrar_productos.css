@@ -1,0 +1,47 @@
+.seccion-buscador{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 15px;
+}
+
+.seccion-buscador input{
+    padding: 5px;
+    border-radius: 120px;
+    border: none;
+}
+
+.seccion-buscador select{
+    padding: 4px;
+}
+
+.seccion-buscador button{
+    padding: 5px;
+    background-color: #ff6b16;
+    color: white;
+    border: none;
+    transition: 0.5s;
+}
+
+.seccion-buscador button:hover{
+    transform: scale(1.1);
+    border-radius: 5px;
+    background-color: #C8172C;
+}
+
+input:focus,
+select:focus {
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+select{
+    background-color: #ff6b16;
+    color: white;
+    transition: 0.5s;
+}
+
+select:focus{
+    background-color: #C8172C;
+}
