@@ -79,28 +79,29 @@ function cambiarCantidad(id, cambio) {
     mostrarCarrito();
 }
 
+
 function agregarAlCarrito(producto) {
+
     const productoExistente = carrito.find(
         (item) => String(item.id) === String(producto.id)
     );
 
     if (productoExistente) {
-        productoExistente.cantidad = Number(productoExistente.cantidad || 0) + 1;
+        productoExistente.cantidad =
+            Number(productoExistente.cantidad || 0) + 1;
     } else {
-        carrito.push({ ...producto, cantidad: 1 });
+        carrito.push({
+            ...producto,
+            cantidad: 1
+        });
     }
 
     guardarCarrito();
     mostrarCarrito();
 
-    const aviso = document.getElementById("aviso-carrito");
-    const mensaje = document.getElementById("aviso-mensaje");
-
-    if (aviso && mensaje && window.bootstrap) {
-        mensaje.textContent = `${producto.nombre} agregado al carrito`;
-        bootstrap.Toast.getOrCreateInstance(aviso, { delay: 2500 }).show();
-    }
+    mostrarProductoAgregado(producto.nombre);
 }
+
 
 
 const btnCarrito = document.getElementById("btn-carrito");
