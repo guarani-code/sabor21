@@ -165,6 +165,49 @@
     </div>
 </div>
 
+        
+<!-- MODAL PRODUCTO AGREGADO -->
+<div class="modal-overlay" id="modalProductoAgregado">
+    <div class="modal modal-success">
+        <button
+            type="button"
+            class="modal-close"
+            onclick="cerrarModal('modalProductoAgregado')"
+            aria-label="Cerrar modal"
+        >
+            &times;
+        </button>
+
+        <div class="modal-icon">
+            ✓
+        </div>
+        <h2>¡Producto agregado!</h2>
+        <p id="mensajeProductoAgregado">
+            El producto se agregó correctamente a tu carrito.
+        </p>
+
+        <div class="modal-actions">
+            <button
+                type="button"
+                class="modal-btn secondary"
+                onclick="cerrarModal('modalProductoAgregado')"
+            >
+                Seguir comprando
+            </button>
+            <button
+                type="button"
+                class="modal-btn"
+                onclick="cerrarModal('modalProductoAgregado'); document.getElementById('btn-carrito').click()"
+            >
+                Ver carrito
+                <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+        </div>
+        <div class="modal-decoration"></div>
+    </div>
+</div>
+
+
 
         <!-- JAVASCRIPT -->
 
