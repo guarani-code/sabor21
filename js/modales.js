@@ -72,3 +72,20 @@ function mostrarMensaje(tipo, titulo, mensaje) {
 
     abrirModal("modalMensaje");
 }
+
+/* Mostrar productos */
+
+function mostrarProductoAgregado(nombreProducto) {
+
+    const mensaje = document.getElementById(
+        "mensajeProductoAgregado"
+    );
+
+    if (!mensaje) return;
+
+    mensaje.textContent =
+        `${nombreProducto} se agregó correctamente a tu carrito.`;
+
+    abrirModal("modalProductoAgregado");
+}
+
