@@ -37,12 +37,12 @@ $total_activos = $datos['productos_activos'];
 
                 <span class="nav-titulo">PRINCIPAL</span>
 
-                <a href="#" class="nav-link active">
+                <a href="dashboard.php" class="nav-link active">
                     <i class="fa-solid fa-chart-pie"></i>
                     <span>Dashboard</span>
                 </a>
 
-                <a href="#" class="nav-link">
+                <a href="mostrar_productos.php" class="nav-link">
                     <i class="fa-solid fa-utensils"></i>
                     <span>Productos</span>
                 </a>
@@ -133,7 +133,7 @@ $total_activos = $datos['productos_activos'];
                         <div class="stat-info">
                             <p>Total de productos</p>
                             <h2>
-                                <?= $totalProductos ?>
+                                <?= $total_productos ?>
                             </h2>
                         </div>
 
@@ -147,7 +147,7 @@ $total_activos = $datos['productos_activos'];
                         <div class="stat-info">
                             <p>Total de categorías</p>
                             <h2>
-                                <?= $totalCategorias ?>
+                                <?= $total_categorias ?>
                             </h2>
                         </div>
 
@@ -161,7 +161,7 @@ $total_activos = $datos['productos_activos'];
                         <div class="stat-info">
                             <p>Total de empleados</p>
                             <h2>
-                                <?= $totalEmpleados ?>
+                                <?= $total_activos ?>
                             </h2>
                         </div>
 

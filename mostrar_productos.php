@@ -33,7 +33,7 @@
 
                 <span class="nav-titulo">PRINCIPAL</span>
 
-                <a href="#" class="nav-link">
+                <a href="dashboard.php" class="nav-link">
                     <i class="fa-solid fa-chart-pie"></i>
                     <span>Dashboard</span>
                 </a>
