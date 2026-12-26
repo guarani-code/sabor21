@@ -134,5 +134,6 @@
 
              <!--Javascript-->
              <script src="js/tema.js"></script>
+             <script src="js/mostrar_productos.js"></script>
 </body>
 </html>
