@@ -20,7 +20,7 @@ async function mostrarProductos(){
 
             tarjeta.innerHTML = `
                 <img src="${producto.img}" alt="">
-                <div class="producto-info">
+                <div class="item-productos">
                     <h3>${producto.nombre}</h3>
                     <p>${producto.ingredientes}</p>
                     <span class="precio">
