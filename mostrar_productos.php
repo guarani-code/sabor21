@@ -1,15 +1,16 @@
-<?php 
+<?php
 
-    session_start();
+session_start();
 
-    if (!isset($_SESSION['usuario_id'])) {
-        header("Location: ../admin/login.php");
-        exit;
-    }
+if (!isset($_SESSION['usuario_id'])) {
+    header("Location: ../admin/login.php");
+    exit;
+}
 ?>
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,6 +19,7 @@
     <link rel="stylesheet" href="css/mostrar_productos.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
 
     <div class="dashboard-container">
@@ -103,37 +105,38 @@
 
                 </div>
 
-                </header>
+            </header>
 
             <!--Contenido-->
 
-                <div class="seccion-buscador">
-                    <div>
-                        <input type="text" name="" id="" placeholder="Buscar producto">
-                        <button>Buscar</button>
-                    </div>
-                    <div>
-                        <h6>Filtrar</h6>
-                        <select name="" id="">
-                            <option value="">Hamburguesas</option>
-                            <option value="">Lomitos</option>
-                            <option value="">Papas</option>
-                        </select>
-                    </div>
-                    
+            <div class="seccion-buscador">
+                <div>
+                    <input type="text" name="" id="" placeholder="Buscar producto">
+                    <button>Buscar</button>
+                </div>
+                <div>
+                    <h6>Filtrar</h6>
+                    <select name="categorias" id="categorias">
+                        <option value="">Hamburguesas</option>
+                        <option value="">Lomitos</option>
+                        <option value="">Papas</option>
+                    </select>
                 </div>
 
-                <div class="contenedor-productos">
-                    <div class="mostrar-productos">
-                        <!-- Mostrar productos -->
-                    </div>
+            </div>
+
+            <div class="contenedor-productos">
+                <div class="mostrar-productos" id="productosGrid">
+                    <!-- Mostrar productos -->
                 </div>
+            </div>
 
-                </main>
+        </main>
 
 
-             <!--Javascript-->
-             <script src="js/tema.js"></script>
-             <script src="js/mostrar_productos.js"></script>
+        <!--Javascript-->
+        <script src="js/tema.js"></script>
+        <script src="js/mostrar_productos.js"></script>
 </body>
+
 </html>

@@ -1,4 +1,4 @@
-const contenedor = document.getElementById("mostrar-productos");
+const contenedor = document.getElementById("productosGrid");
 
 async function mostrarProductos(){
     try{
