@@ -19,7 +19,7 @@ async function mostrarProductos(){
             tarjeta.classList.add("producto-card");
 
             tarjeta.innerHTML = `
-                <img src="${producto.img}" alt="">
+                <img class= "imagen-producto" src="${producto.img}" alt="">
                 <div class="item-productos">
                     <h3>${producto.nombre}</h3>
                     <p>${producto.ingredientes}</p>
