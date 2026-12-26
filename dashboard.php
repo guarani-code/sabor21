@@ -47,11 +47,6 @@ $total_activos = $datos['productos_activos'];
                     <span>Productos</span>
                 </a>
 
-                <a href="#" class="nav-link">
-                    <i class="fa-solid fa-list"></i>
-                    <span>Categorías</span>
-                </a>
-
                 <span class="nav-titulo">GESTIÓN</span>
 
                 <a href="#" class="nav-link">
