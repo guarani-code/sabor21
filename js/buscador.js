@@ -7,7 +7,7 @@ const btnBuscar = document.getElementById("btnBuscar");
         console.log(texto.includes("Hamburguesa"));
 
         const resultado = productos.filter(producto =>{
-            return producto.nombre.toLowerCase().include(texto);
+            return producto.nombre.toLowerCase().includes(texto);
         });
 
         mostrarProductos(resultado);
