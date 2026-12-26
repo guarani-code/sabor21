@@ -2,7 +2,12 @@
     require_once "conexion.php";
 
     try{
-        $sql = "SELECT pro_id, pro_nombre, pro_descripcion, pro_precio, pro_img
+        $sql = "SELECT 
+                pro_id AS id,
+                pro_nombre AS nombre,
+                pro_descripcion AS ingredientes,
+                pro_precio AS precio,
+                pro_img AS img
         FROM productos
         WHERE estado = TRUE
         ORDER BY pro_id DESC";
