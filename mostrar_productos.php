@@ -106,7 +106,7 @@ if (!isset($_SESSION['usuario_id'])) {
 
             <div class="seccion-buscador">
                 <div>
-                    <input type="text" name="" id="" placeholder="Buscar producto">
+                    <input type="text" name="" id="buscador-producto" placeholder="Buscar producto">
                     <button>Buscar</button>
                 </div>
                 <div>
@@ -138,6 +138,7 @@ if (!isset($_SESSION['usuario_id'])) {
         <!--Javascript-->
         <script src="js/tema.js"></script>
         <script src="js/mostrar_productos.js"></script>
+        <script src="js/buscador.js"></script>
 </body>
 
 </html>
