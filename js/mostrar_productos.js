@@ -19,9 +19,9 @@ async function mostrarProductos(){
             tarjeta.classList.add("producto-card");
 
             tarjeta.innerHTML = `
-                <img class= "imagen-producto" src="${producto.img}" alt="">
                 <div class="item-productos">
                     <h3>${producto.nombre}</h3>
+                    <img class= "imagen-producto" src="${producto.img}" alt="">
                     <p>${producto.ingredientes}</p>
                     <span class="precio">
                         ${Number(producto.precio).toLocaleString("es-PY")} Gs.
