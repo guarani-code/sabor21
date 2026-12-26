@@ -116,10 +116,16 @@ if (!isset($_SESSION['usuario_id'])) {
                 </div>
                 <div>
                     <h6>Filtrar</h6>
-                    <select name="categorias" id="categorias">
-                        <option value="">Hamburguesas</option>
-                        <option value="">Lomitos</option>
-                        <option value="">Papas</option>
+                    <select id="filtroCategoria">
+                        <option value="Todas">Todas las categorías</option>
+                        <option value="Hamburguesas">Hamburguesas</option>
+                        <option value="Pizzas">Pizzas</option>
+                        <option value="Lomitos y sándwiches">Lomitos y sándwiches</option>
+                        <option value="Bebidas">Bebidas</option>
+                        <option value="Papas y acompañamiento">Papas y acompañamientos</option>
+                        <option value="Pollos y picadas">Pollos y picadas</option>
+                        <option value="Combos">Combos y promociones</option>
+                        <option value="Postres">Bebidas</option>
                     </select>
                 </div>
 
