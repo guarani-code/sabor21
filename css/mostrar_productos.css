@@ -48,7 +48,7 @@ select:focus{
 
 /*productos*/
 
-#productos {
+.contenedor-productos {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     justify-items: center;
@@ -129,7 +129,7 @@ select:focus{
 
 /*responsive*/
 @media (max-width: 768px) {
-    #productos{
+    .contenedor-productos{
         grid-template-columns: repeat(2,1fr);
     }
 
