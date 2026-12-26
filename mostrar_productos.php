@@ -47,7 +47,7 @@ if (!isset($_SESSION['usuario_id'])) {
 
                 <span class="nav-titulo">GESTIÓN</span>
 
-                <a href="#" class="nav-link">
+                <a href="empleados.php" class="nav-link">
                     <i class="fa-solid fa-users"></i>
                     <span>Empleados</span>
                 </a>
